@@ -327,7 +327,7 @@ function ngTog(b){const g=b.parentNode;g.classList.toggle('open');NGO=g.classLis
 function bclick(e){const c=e.target.closest('td[data-n]');if(c)bgo(c.dataset.n,+c.dataset.y,+c.dataset.i)}
 function bgo(id,y,i){PER.y=y;PER.m=i;const a=document.getElementById('pm'),b=document.getElementById('py');if(a)a.value=i;if(b)b.value=y;perUpdate();EF={id,y,i};if(location.hash==='#'+id)route();else location.hash=id}
 function efFocus(){if(!EF)return;const e=document.getElementById('em'+EF.i);if(e){e.scrollIntoView({block:'center'});e.focus();e.select()}EF=null}
-const YRS=[2024,2025,2026,2027,2028,2029,2030];let BW={l:'1',a:2024,b:2026,q:''};
+const YRS=[2024,2025,2026,2027,2028,2029,2030];let BW={l:'1',a:2026,b:2026,q:''};
 const mtabs=a=>`<div class="chips"><a class="${a?'':'on'}" href="#monitor">Status bulanan</a><a class="${a?'on':''}" href="#monitor-bowler">Bowler · Riwayat</a></div>`;
 function setPer(){PER.m=+document.getElementById('pm').value;PER.y=+document.getElementById('py').value;perUpdate();route()}
 function efill(id){const n=N[id],y=+document.getElementById('eyr').value,a=yv(n,y)||[];MO.forEach((_,i)=>{document.getElementById('em'+i).value=a[i]!=null?a[i]:''});document.getElementById('emt').textContent='Nilai bulanan '+y}
